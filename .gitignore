@@ -16,7 +16,7 @@ app-python/__pycache__/
 build/
 
 # outputs/
-paper/
+# paper/
 main-cvs-static
 new-instructions
 
